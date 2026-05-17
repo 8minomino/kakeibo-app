@@ -1,0 +1,10 @@
+{
+  "name": "家計簿",
+  "short_name": "家計簿",
+  "description": "スマホで収入と支出を記録できるシンプルな家計簿アプリです。",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fff6fa",
+  "theme_color": "#d83f87",
+  "lang": "ja"
+}
